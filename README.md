@@ -7,4 +7,4 @@ Télécharge des Reels Facebook publics dans la galerie Android. Usage personnel
 
 L'APK est signé avec la clé de debug de cette machine (`~/.android/debug.keystore`). Conservez ce fichier : sans lui, une mise à jour impose de désinstaller l'application.
 
-Si Facebook change son site, le code à corriger est `lib/providers/facebook_public_provider.dart`.
+Si Facebook change son site, le code à corriger est `lib/providers/facebook_provider.dart`.
